@@ -1,0 +1,25 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+
+# Lua temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Love2D packaged builds and export folders
+dist/
+build/
+release/
+bin/
+*.love
+*.zip
+
+# Logs
+*.log
